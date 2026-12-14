@@ -21,7 +21,7 @@ jobs:
     needs: [ci, npm-publish]
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v5.1.0
 
       - name: Extract version from tag
         id: version
@@ -50,7 +50,7 @@ jobs:
       contents: read
       id-token: write  # required for npm provenance
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v5.1.0
 
       - uses: actions/setup-node@v5
         with:
