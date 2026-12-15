@@ -2,6 +2,15 @@
 
 <!-- Add new entries at the top, newest first. -->
 
+- 2026-12-15T10:49:04Z, okf-staleness workflow re-synced from the okf-kit 0.29.0
+  template, so text a pull request controls (file names, messages) reaches the
+  job summary and the annotations only escaped; the pin moved from
+  okf-kit@0.18.0 to okf-kit@0.29.0. Measured on this bundle before the change
+  with `okf-kit check --json --require-anchors docs/okf`: at okf-kit@0.18.0, 0
+  errors, 1 warnings, 0 notices (exit 0); at okf-kit@0.29.0, 0 errors, 5
+  warnings, 0 notices (exit 0). Difference by rule: reserved-files-structure
+  warnings 0 -> 4. No error is new.
+
 - 2026-11-17T14:38:00Z, release 0.14.1: `package.json`'s version field and dependency ranges changed in place
   (no cited line moved, scripts and `bin` unchanged; `src/version.ts` still reads the version from it);
   `index-freshness-vs-code-freshness.md` re-checked and re-stamped.
